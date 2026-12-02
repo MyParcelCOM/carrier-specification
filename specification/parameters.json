@@ -23,8 +23,8 @@
   "query-filter-location_type": {
     "$ref": "./parameters/query-filter-location_type.json"
   },
-  "query-filter-ignore_locker_availability": {
-    "$ref": "./parameters/query-filter-ignore_locker_availability.json"
+  "query-ignore_locker_availability": {
+    "$ref": "./parameters/query-ignore_locker_availability.json"
   },
   "query-street": {
     "$ref": "./parameters/query-street.json"
