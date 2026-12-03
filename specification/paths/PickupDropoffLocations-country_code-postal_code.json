@@ -24,6 +24,9 @@
         "$ref": "#/components/parameters/query-city"
       },
       {
+        "$ref": "#/components/parameters/query-ignore_locker_availability"
+      },
+      {
         "$ref": "#/components/parameters/query-filter-categories"
       },
       {
